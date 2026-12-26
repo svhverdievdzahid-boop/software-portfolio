@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+.venv/
+venv/
+tmp/
+dist/
+build/
+*.egg-info/
+*.pdf
+*.log
+
+# Preserve requested adversarial failure evidence.
+!failed_match_tests/**/*.log
+!failed_match_tests/*.log
+
+# Version the synthetic benchmark deliverable.
+!reports/benchmark_match_results.pdf
